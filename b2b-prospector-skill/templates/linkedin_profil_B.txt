@@ -1,0 +1,333 @@
+TEMPLATE LINKEDIN - PROFIL B (SITE OBSOLÈTE)
+============================================
+
+Variables à personnaliser :
+- [PRENOM] : Prénom du contact
+- [ENTREPRISE] : Nom de l'entreprise
+- [URL_SITE] : URL du site web actuel
+- [SECTEUR] : Secteur d'activité
+- [PROBLEME_SPECIFIQUE] : Problème identifié sur le site
+- [VOTRE_NOM] : Votre nom
+
+IMPORTANT : Messages LinkedIn doivent être COURTS (300 caractères max pour invitations)
+
+---
+
+VERSION 1 : INVITATION LINKEDIN (COURTE)
+
+Bonjour [PRENOM],
+
+Je vois que vous dirigez [ENTREPRISE]. J'ai jeté un œil à votre site
+et je pense avoir identifié quelques opportunités d'optimisation.
+
+J'aimerais échanger avec vous sur le sujet.
+
+[VOTRE_NOM]
+
+---
+
+VERSION 2 : MESSAGE APRÈS CONNEXION (ANGLE AUDIT)
+
+Bonjour [PRENOM],
+
+Merci d'avoir accepté ma connexion !
+
+J'ai visité [URL_SITE] et j'ai constaté que le site n'est pas
+responsive mobile (70% de vos visiteurs sont probablement sur smartphone).
+
+Ça explique sûrement pourquoi votre taux de conversion est faible.
+
+Je peux vous faire un audit gratuit de 15 minutes pour identifier
+les 3 optimisations qui doubleraient vos conversions.
+
+Intéressé(e) ?
+
+Cordialement,
+[VOTRE_NOM]
+
+---
+
+VERSION 3 : MESSAGE APRÈS CONNEXION (ANGLE PREMIÈRE IMPRESSION)
+
+Bonjour [PRENOM],
+
+Félicitations pour le parcours de [ENTREPRISE] !
+
+J'ai visité votre site [URL_SITE] et malheureusement, le design
+daté ne reflète pas la qualité de votre expertise en [SECTEUR].
+
+Dans un marché où les prospects comparent 3-4 entreprises avant
+de choisir, la première impression digitale fait la différence.
+
+Je peux vous montrer comment transformer votre site en machine
+à générer des leads qualifiés.
+
+Vous auriez 15 minutes cette semaine ?
+
+Bien à vous,
+[VOTRE_NOM]
+
+---
+
+VERSION 4 : MESSAGE APRÈS CONNEXION (ANGLE MOBILE)
+
+Bonjour [PRENOM],
+
+J'ai visité [URL_SITE] depuis mon smartphone et l'expérience
+est problématique :
+→ Texte illisible sans zoomer
+→ Navigation compliquée
+→ Formulaire non-fonctionnel
+
+70% de vos visiteurs sont sur mobile... et repartent immédiatement.
+
+Je peux vous montrer en 10 minutes comment corriger ça et
+augmenter vos conversions de +200%.
+
+Ça vous intéresse ?
+
+Cordialement,
+[VOTRE_NOM]
+
+---
+
+VERSION 5 : MESSAGE APRÈS CONNEXION (ANGLE COMPARAISON)
+
+Bonjour [PRENOM],
+
+J'ai comparé votre site [URL_SITE] avec celui de vos concurrents
+directs dans le [SECTEUR].
+
+Constat : ils ont tous modernisé leur site ces 2-3 dernières années,
+avec design responsive, formulaires optimisés, CTA clairs.
+
+Résultat : ils captent les leads que vous devriez obtenir.
+
+Je ne dis pas ça pour critiquer, mais parce que votre expertise
+mérite d'être mieux présentée.
+
+15 minutes pour voir comment rattraper ce retard ?
+
+Bien à vous,
+[VOTRE_NOM]
+
+---
+
+VERSION 6 : MESSAGE APRÈS CONNEXION (ANGLE TÉMOIGNAGE)
+
+Bonjour [PRENOM],
+
+Je travaille avec [CLIENT SECTEUR SIMILAIRE], [SECTEUR] comme vous,
+qui avait le même problème : site web daté, peu de conversions.
+
+Après refonte :
+→ Temps sur site : x4 (30 sec → 2 min)
+→ Demandes mensuelles : x10 (2 → 22)
+→ Taux de conversion : 0.8% → 3.5%
+
+Le plus frustrant pour eux ? "On aurait dû le faire il y a 2 ans."
+
+Je pense que [ENTREPRISE] pourrait obtenir des résultats similaires.
+
+Vous seriez partant(e) pour un échange rapide ?
+
+Cordialement,
+[VOTRE_NOM]
+
+---
+
+VERSION 7 : MESSAGE INMAIL (POUR PREMIUM)
+
+Objet : [ENTREPRISE] - Votre site web vous dessert
+
+Bonjour [PRENOM],
+
+Votre profil montre une belle expertise en [SECTEUR], mais
+j'ai visité [URL_SITE] et j'ai identifié plusieurs problèmes
+qui limitent votre génération de leads :
+
+❌ Design daté (pré-2015)
+❌ Non-responsive mobile
+❌ Pas de formulaires optimisés
+❌ Temps de chargement lent
+
+Résultat probable : taux de rebond >70%, conversions <1%.
+
+Votre site actuel vous fait perdre des contrats face à des
+concurrents avec un site moderne.
+
+J'accompagne des [SECTEUR] à transformer leur site en machine
+à générer des leads (25-40 demandes qualifiées/mois en moyenne).
+
+Exemple : [CLIENT SIMILAIRE] a multiplié par 8 ses demandes
+entrantes après refonte (3 → 24/mois).
+
+Je vous propose un audit gratuit de 15 minutes pour identifier
+les optimisations prioritaires.
+
+Disponible cette semaine ?
+
+Bien cordialement,
+[VOTRE_NOM]
+[LIEN CALENDLY ou TELEPHONE]
+
+---
+
+VERSION 8 : MESSAGE AVEC LIEN VIDÉO (LOOM)
+
+Bonjour [PRENOM],
+
+J'ai passé 5 minutes à analyser [URL_SITE] et j'ai enregistré
+un audit vidéo rapide pour vous montrer les opportunités
+d'optimisation que j'ai identifiées.
+
+[LIEN VIDÉO LOOM]
+
+En résumé :
+→ 3 problèmes critiques qui tuent vos conversions
+→ 2 quick wins à implémenter en 48h
+→ Estimation ROI refonte pour votre activité
+
+Aucune obligation, juste du feedback constructif.
+
+Si ça vous intéresse, on peut échanger 15 minutes pour creuser.
+
+Bien à vous,
+[VOTRE_NOM]
+
+---
+
+STRATÉGIE LINKEDIN POUR PROFIL B :
+
+1. PHASE 1 : Préparation (Avant invitation)
+   - Visiter le site en détail (desktop + mobile)
+   - Noter 3-4 problèmes concrets
+   - Prendre screenshots si possible
+   - Identifier le problème #1
+
+2. PHASE 2 : Invitation (Jour 0)
+   - Mentionner qu'on a visité le site
+   - Teaser "opportunités d'optimisation"
+   - Ton constructif, pas critique
+
+3. PHASE 3 : Premier message (Jour 1-2)
+   - Mentionner 1-2 problèmes spécifiques
+   - Quantifier l'impact (conversions, mobile, etc.)
+   - Proposer audit gratuit
+
+4. PHASE 4 : Follow-up (Jour 5-7)
+   - Partager cas client similaire (avant/après)
+   - Apporter données chiffrées (benchmarks secteur)
+   - Relancer avec question ouverte
+
+5. PHASE 5 : Dernier message (Jour 14)
+   - Message court, léger
+   - Laisser porte ouverte
+   - "Si un jour vous envisagez une refonte..."
+
+---
+
+TECHNIQUE AVANCÉE : AUDIT VIDÉO LOOM
+
+Pour se démarquer, créer une vidéo Loom (3-5 min) :
+
+1. Visiter le site en partage d'écran
+2. Pointer 3-4 problèmes concrets
+3. Montrer exemples de sites similaires bien faits
+4. Proposer 2-3 quick wins
+5. Terminer par appel à l'action (RDV)
+
+Taux de réponse : 40-60% (vs 15-20% pour message texte)
+
+Structure vidéo :
+- 0:00-0:30 : Introduction + pourquoi cette vidéo
+- 0:30-2:00 : Analyse site (problèmes identifiés)
+- 2:00-3:30 : Opportunités + benchmarks
+- 3:30-4:00 : Appel à l'action + coordonnées
+
+---
+
+BONNES PRATIQUES PROFIL B :
+
+✅ À FAIRE :
+- Être factuel et spécifique (pas "site moche" mais "non-responsive mobile")
+- Quantifier l'impact ("70% visiteurs sur mobile")
+- Ton constructif ("ne reflète pas votre expertise")
+- Proposer quick wins gratuits
+- Comparer avec concurrents si pertinent
+- Screenshots pour illustrer (si possible)
+
+❌ À ÉVITER :
+- Ton condescendant ou méprisant
+- Critique générique sans détails
+- Parler uniquement d'esthétique (focus business)
+- Survendre (rester conseil)
+- Messages trop longs
+- Insister si pas de réponse
+
+---
+
+OBJECTIONS FRÉQUENTES & RÉPONSES :
+
+**"Notre site fonctionne très bien"**
+→ "Super ! Quand vous dites 'très bien', vous avez combien de demandes
+par mois via le site ? Si c'est moins de 20, il y a probablement
+des optimisations possibles."
+
+**"On a pas le budget pour une refonte"**
+→ "Je comprends. En fait, une refonte peut se faire par étapes.
+On peut commencer par les optimisations prioritaires (mobile,
+formulaires) pour quelques milliers d'euros, et voir le ROI
+avant d'aller plus loin."
+
+**"On va le refaire bientôt"**
+→ "Parfait ! Justement, avant de lancer le projet, un audit externe
+peut être utile pour ne rien oublier. Je peux vous faire ça gratuitement
+en 15 minutes si ça vous aide."
+
+**"J'ai déjà un prestataire"**
+→ "Tant mieux ! Je ne cherche pas à le remplacer. Mon audit peut
+juste vous donner une vision externe et des points à vérifier
+avec lui. Sans engagement de votre part."
+
+---
+
+TIMING LINKEDIN :
+
+Meilleurs moments pour envoyer :
+- Mardi-Jeudi : 8h-9h (avant le rush)
+- Mardi-Jeudi : 12h-13h (pause déjeuner)
+- Mercredi : 17h-19h (fin de journée)
+
+Éviter :
+- Lundi matin (surcharge inbox)
+- Vendredi après-midi (mode weekend)
+- Weekend (faible activité B2B)
+
+---
+
+MÉTRIQUES DE SUCCÈS :
+
+- Taux d'acceptation invitation : >50% (plus fort que Profil A car site existe)
+- Taux de réponse premier message : >25%
+- Taux de conversion RDV : >15%
+
+Avec audit vidéo Loom :
+- Taux de réponse : >45%
+- Taux de conversion RDV : >25%
+
+---
+
+CALL TO ACTION VARIÉS :
+
+Varier pour tester ce qui fonctionne :
+
+1. "Vous auriez 15 minutes cette semaine ?"
+2. "Ça vous intéresse ?"
+3. "Disponible pour un échange rapide ?"
+4. "Je vous envoie le lien Calendly ?"
+5. "Vous êtes partant(e) pour un audit gratuit ?"
+6. "Quand seriez-vous disponible ?"
+7. "Je vous appelle ou vous préférez un visio ?"
+
+Tester et analyser ce qui génère le plus de réponses.

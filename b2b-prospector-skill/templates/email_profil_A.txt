@@ -1,0 +1,152 @@
+TEMPLATE EMAIL - PROFIL A (PAS DE SITE WEB)
+===========================================
+
+Variables à personnaliser :
+- [ENTREPRISE] : Nom de l'entreprise du prospect
+- [PRENOM] ou [M./Mme] : Prénom du contact ou civilité
+- [SECTEUR] : Secteur d'activité
+- [VILLE] : Ville de l'entreprise
+- [X] : Chiffre ou statistique pertinente
+- [VOTRE_NOM] : Votre nom
+- [VOTRE_ENTREPRISE] : Nom de votre entreprise
+- [VOTRE_TELEPHONE] : Votre numéro de téléphone
+- [VOTRE_EMAIL] : Votre email
+
+---
+
+VERSION 1 : ANGLE "OPPORTUNITÉ MANQUÉE"
+
+Objet : [ENTREPRISE] - Opportunité manquée sur [VILLE]
+
+Bonjour [PRENOM/M./Mme],
+
+En analysant le marché du [SECTEUR] sur [VILLE], j'ai remarqué que
+[ENTREPRISE] n'apparaît pas dans les recherches en ligne, contrairement
+à vos concurrents directs.
+
+Chiffre clé : 78% des clients cherchent leur [TYPE PRESTATION] sur
+Google avant de contacter une entreprise.
+
+Sans site web, vous passez à côté de ces opportunités quotidiennes.
+
+J'accompagne des professionnels du [SECTEUR] à créer leur présence
+digitale et à générer 15-30 demandes qualifiées par mois.
+
+Seriez-vous disponible pour un échange de 15 minutes cette semaine ?
+Je vous offre un audit gratuit de votre positionnement digital.
+
+Bien cordialement,
+[VOTRE_NOM]
+[VOTRE_ENTREPRISE]
+[VOTRE_TELEPHONE]
+[VOTRE_EMAIL]
+
+---
+
+VERSION 2 : ANGLE "INVISIBILITÉ EN LIGNE"
+
+Objet : [ENTREPRISE] - Invisible en ligne ?
+
+Bonjour [PRENOM/M./Mme],
+
+J'ai essayé de trouver [ENTREPRISE] en ligne pour en savoir plus
+sur vos services en [SECTEUR], mais je n'ai rien trouvé à part
+une page Facebook.
+
+Comme je ne suis probablement pas le seul dans ce cas, j'imagine
+que cela vous fait perdre pas mal d'opportunités business.
+
+Je travaille avec des [SECTEUR] comme vous pour :
+→ Créer une vitrine professionnelle 24/7
+→ Automatiser la génération de demandes de devis
+→ Vous rendre visible face à vos concurrents
+
+Intéressé(e) par un échange rapide de 15 minutes ?
+
+Cordialement,
+[VOTRE_NOM]
+[VOTRE_ENTREPRISE]
+[VOTRE_TELEPHONE]
+
+---
+
+VERSION 3 : ANGLE "COMPARAISON CONCURRENCE"
+
+Objet : [ENTREPRISE] vs vos concurrents sur [VILLE]
+
+Bonjour [PRENOM/M./Mme],
+
+En consultant les entreprises de [SECTEUR] sur [VILLE], j'ai constaté
+que vos principaux concurrents ont tous un site web moderne qui leur
+permet de capter des leads en continu.
+
+Pendant ce temps, [ENTREPRISE] reste invisible en ligne.
+
+Résultat :
+- Vos concurrents captent les clients qui cherchent en ligne
+- Vous dépendez du bouche-à-oreille et du réseau
+- Votre crédibilité en prend un coup face aux nouveaux clients
+
+Je peux vous montrer comment rattraper ce retard en 3-4 semaines,
+avec un site qui génère des demandes qualifiées automatiquement.
+
+15 minutes pour en discuter ?
+
+Bien à vous,
+[VOTRE_NOM]
+[VOTRE_ENTREPRISE]
+[VOTRE_TELEPHONE]
+
+---
+
+VERSION 4 : ANGLE "AUDIT GRATUIT"
+
+Objet : Audit gratuit pour [ENTREPRISE]
+
+Bonjour [PRENOM/M./Mme],
+
+Je réalise actuellement une étude sur la présence digitale des
+[SECTEUR] en région [REGION].
+
+J'ai constaté que [ENTREPRISE] n'a pas encore de site web, ce qui
+représente un manque à gagner estimé à [X] demandes par mois
+(basé sur les volumes de recherche Google).
+
+Je vous propose un audit gratuit de 15 minutes pour vous montrer :
+✓ Combien de personnes cherchent vos services en ligne
+✓ Comment vos concurrents se positionnent
+✓ Le ROI d'un site web pour votre activité
+
+Sans engagement, juste pour vous donner des chiffres concrets.
+
+Ça vous intéresse ?
+
+Cordialement,
+[VOTRE_NOM]
+[VOTRE_ENTREPRISE]
+[VOTRE_TELEPHONE]
+
+---
+
+CONSEILS D'UTILISATION :
+
+1. Choisir la version selon le profil du prospect :
+   - Version 1 : Prospect analytique, aime les chiffres
+   - Version 2 : Prospect relationnel, approche empathique
+   - Version 3 : Prospect compétitif, motivé par la concurrence
+   - Version 4 : Prospect prudent, veut du concret sans engagement
+
+2. Personnaliser au maximum :
+   - Mentionner un concurrent spécifique si possible
+   - Utiliser des chiffres réels sur le secteur
+   - Adapter le ton au secteur (formel pour conseil, direct pour artisanat)
+
+3. Timing d'envoi optimal :
+   - Mardi, Mercredi, Jeudi : meilleurs jours
+   - 9h-10h ou 14h-15h : meilleures heures
+   - Éviter lundi matin et vendredi après-midi
+
+4. Follow-up :
+   - Relance 1 : J+3 si pas de réponse
+   - Relance 2 : J+7 avec autre angle
+   - Relance 3 : J+14 puis archiver si pas de réponse

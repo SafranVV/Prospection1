@@ -1,0 +1,215 @@
+TEMPLATE LINKEDIN - PROFIL A (PAS DE SITE WEB)
+===============================================
+
+Variables à personnaliser :
+- [PRENOM] : Prénom du contact
+- [ENTREPRISE] : Nom de l'entreprise
+- [SECTEUR] : Secteur d'activité
+- [X] : Chiffre pertinent
+- [VOTRE_NOM] : Votre nom
+
+IMPORTANT : Messages LinkedIn doivent être COURTS (300 caractères max pour invitations)
+
+---
+
+VERSION 1 : INVITATION LINKEDIN (COURTE)
+
+Bonjour [PRENOM],
+
+Je vois que vous dirigez [ENTREPRISE] dans le [SECTEUR].
+J'accompagne des professionnels de votre secteur à développer
+leur visibilité digitale.
+
+J'aimerais échanger avec vous sur ce sujet.
+
+[VOTRE_NOM]
+
+---
+
+VERSION 2 : MESSAGE APRÈS CONNEXION (ANGLE DIRECT)
+
+Bonjour [PRENOM],
+
+Merci d'avoir accepté ma demande de connexion !
+
+J'ai remarqué que [ENTREPRISE] n'a pas encore de site web.
+
+Je travaille avec des [SECTEUR] pour créer leur présence en ligne
+et générer 15-30 leads qualifiés par mois.
+
+Seriez-vous ouvert(e) à un échange rapide (15 min) sur le sujet ?
+
+Je vous offre un audit gratuit de votre positionnement digital.
+
+Bien à vous,
+[VOTRE_NOM]
+
+---
+
+VERSION 3 : MESSAGE APRÈS CONNEXION (ANGLE OPPORTUNITÉ)
+
+Bonjour [PRENOM],
+
+Félicitations pour le parcours de [ENTREPRISE] !
+
+J'ai constaté que vous n'avez pas encore de site web, ce qui doit
+limiter votre visibilité face à des prospects qui cherchent en ligne.
+
+78% des clients B2B cherchent sur Google avant de contacter une entreprise.
+
+Sans présence digitale, ces opportunités vont... à vos concurrents.
+
+Je peux vous montrer comment capter ces leads en automatique.
+
+Ça vous intéresse ?
+
+Cordialement,
+[VOTRE_NOM]
+
+---
+
+VERSION 4 : MESSAGE APRÈS CONNEXION (ANGLE ÉTUDE)
+
+Bonjour [PRENOM],
+
+Je réalise une étude sur la digitalisation des [SECTEUR] en France.
+
+J'ai vu que [ENTREPRISE] s'appuie principalement sur le réseau
+et le bouche-à-oreille (pas de site web pour l'instant).
+
+Je serais curieux de connaître votre vision sur :
+- Pourquoi ce choix jusqu'à présent ?
+- Quels résultats vous obtenez avec votre approche actuelle ?
+
+Et si ça vous intéresse, je peux vous partager des benchmarks
+de votre secteur (ROI site web, volumes de recherche, etc.)
+
+Vous auriez 10-15 minutes ?
+
+Bien à vous,
+[VOTRE_NOM]
+
+---
+
+VERSION 5 : MESSAGE APRÈS CONNEXION (ANGLE TÉMOIGNAGE)
+
+Bonjour [PRENOM],
+
+Je travaille depuis 3 mois avec [NOM ENTREPRISE SIMILAIRE],
+[SECTEUR] comme vous, qui n'avait pas de site web non plus.
+
+Résultats après mise en ligne :
+→ 22 demandes qualifiées le premier mois
+→ Présence Google établie (page 1 sur requêtes clés)
+→ Crédibilité renforcée face aux prospects
+
+Ils regrettent de ne pas l'avoir fait plus tôt.
+
+Je pense que [ENTREPRISE] pourrait obtenir des résultats similaires.
+
+Vous seriez intéressé(e) par un échange rapide ?
+
+Cordialement,
+[VOTRE_NOM]
+
+---
+
+VERSION 6 : MESSAGE INMAIL (POUR PREMIUM)
+
+Objet : [ENTREPRISE] - Opportunité digitale manquée
+
+Bonjour [PRENOM],
+
+Je tombe sur votre profil en recherchant des [SECTEUR] de qualité.
+
+Votre parcours et votre expertise sont impressionnants, mais
+j'ai constaté que [ENTREPRISE] n'a pas de site web.
+
+Ça signifie que vous passez à côté de :
+→ Tous les prospects qui cherchent en ligne (78% du marché B2B)
+→ La possibilité de générer des leads 24/7
+→ Une crédibilité digitale face aux nouveaux clients
+
+J'accompagne des [SECTEUR] à créer leur présence en ligne et
+à automatiser leur génération de leads.
+
+Ex : [CLIENT SIMILAIRE] génère maintenant 25-30 demandes/mois
+après 2 mois de mise en ligne.
+
+Seriez-vous ouvert(e) à un échange de 15 minutes ?
+Je vous offre un audit gratuit, sans engagement.
+
+Bien cordialement,
+[VOTRE_NOM]
+[LIEN CALENDLY ou TELEPHONE]
+
+---
+
+STRATÉGIE LINKEDIN POUR PROFIL A :
+
+1. PHASE 1 : Invitation (Jour 0)
+   - Message court et non-intrusif
+   - Mentionner lien sectoriel
+   - Pas de vente directe
+
+2. PHASE 2 : Premier message (Jour 1-2)
+   - Remercier pour l'acceptation
+   - Identifier le problème (pas de site)
+   - Proposer valeur concrète (audit gratuit)
+
+3. PHASE 3 : Follow-up si pas de réponse (Jour 5-7)
+   - Apporter de la valeur (chiffres secteur, benchmark)
+   - Partager cas client similaire
+   - Relancer avec question ouverte
+
+4. PHASE 4 : Dernier message (Jour 14)
+   - Message court et léger
+   - "Je ne veux pas être intrusif..."
+   - Laisser porte ouverte
+
+---
+
+BONNES PRATIQUES LINKEDIN :
+
+✅ À FAIRE :
+- Personnaliser VRAIMENT (visiter profil, entreprise)
+- Être concis (300 caractères pour invitation, 500 pour message)
+- Offrir de la valeur avant de demander
+- Utiliser des bullet points (lisibilité)
+- Mentionner un point spécifique du profil/entreprise
+- Terminer par question ouverte
+
+❌ À ÉVITER :
+- Messages génériques type "Je peux vous aider"
+- Pitch de vente dans l'invitation
+- Trop long (>1000 caractères)
+- Trop de follow-ups (max 2-3)
+- Ton agressif ou insistant
+- Parler de soi plutôt que du prospect
+
+---
+
+TIMING LINKEDIN :
+
+Meilleurs moments pour envoyer :
+- Mardi-Jeudi : 8h-9h (avant travail)
+- Mardi-Jeudi : 12h-13h (pause déjeuner)
+- Mardi-Jeudi : 17h-19h (fin de journée)
+
+Éviter :
+- Lundi matin (inbox surchargée)
+- Vendredi après-midi (weekend mode)
+- Weekend (faible activité B2B)
+
+---
+
+MÉTRIQUES DE SUCCÈS :
+
+- Taux d'acceptation invitation : >40%
+- Taux de réponse premier message : >20%
+- Taux de conversion RDV : >10%
+
+Si en-dessous :
+→ Revoir personnalisation
+→ Tester autres angles
+→ Analyser profils qui répondent vs qui ignorent

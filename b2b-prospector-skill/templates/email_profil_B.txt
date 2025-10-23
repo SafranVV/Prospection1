@@ -1,0 +1,206 @@
+TEMPLATE EMAIL - PROFIL B (SITE OBSOLÈTE)
+==========================================
+
+Variables à personnaliser :
+- [ENTREPRISE] : Nom de l'entreprise du prospect
+- [PRENOM] ou [M./Mme] : Prénom du contact ou civilité
+- [URL_SITE] : URL du site web actuel
+- [SECTEUR] : Secteur d'activité
+- [PROBLEME_1], [PROBLEME_2], [PROBLEME_3] : Problèmes spécifiques identifiés
+- [VOTRE_NOM] : Votre nom
+- [VOTRE_ENTREPRISE] : Nom de votre entreprise
+- [VOTRE_TELEPHONE] : Votre numéro de téléphone
+
+---
+
+VERSION 1 : ANGLE "AUDIT SITE WEB"
+
+Objet : [ENTREPRISE] - Votre site web vous dessert
+
+Bonjour [PRENOM/M./Mme],
+
+En visitant [URL_SITE], j'ai constaté plusieurs points qui limitent
+probablement votre génération de leads :
+
+❌ Non-responsive mobile (70% de vos visiteurs sur smartphone)
+❌ Pas de formulaire de [DEMANDE SPÉCIFIQUE]
+❌ Temps de chargement lent (>5 secondes)
+❌ Design daté qui ne reflète pas votre expertise
+
+Votre site actuel donne une image qui ne reflète pas la qualité
+de vos prestations en [SECTEUR].
+
+Résultat : taux de rebond élevé, très peu de conversions.
+
+Je vous propose un audit gratuit de 15 minutes pour identifier
+les 3 optimisations prioritaires qui pourraient doubler votre
+taux de conversion.
+
+Intéressé(e) ?
+
+Cordialement,
+[VOTRE_NOM]
+[VOTRE_ENTREPRISE]
+[VOTRE_TELEPHONE]
+
+---
+
+VERSION 2 : ANGLE "PREMIÈRE IMPRESSION"
+
+Objet : [ENTREPRISE] - Première impression digitale
+
+Bonjour [PRENOM/M./Mme],
+
+On n'a qu'une seule chance de faire une bonne première impression.
+
+J'ai visité [URL_SITE] et malheureusement, le design daté et
+l'expérience utilisateur compliquée ne rendent pas justice à
+votre expertise en [SECTEUR].
+
+Dans un marché où vos prospects comparent 3-4 entreprises avant
+de choisir, votre site web actuel vous fait perdre des contrats.
+
+Je travaille avec des [SECTEUR] pour moderniser leur présence en ligne
+et transformer leur site en machine à générer des leads.
+
+Résultats typiques :
+→ +150% de temps passé sur le site
+→ +300% de demandes de devis
+→ Taux de conversion de 1% à 3-5%
+
+Vous auriez 15 minutes cette semaine pour un audit gratuit ?
+
+Bien à vous,
+[VOTRE_NOM]
+[VOTRE_ENTREPRISE]
+[VOTRE_TELEPHONE]
+
+---
+
+VERSION 3 : ANGLE "MOBILE-FIRST"
+
+Objet : [ENTREPRISE] - 70% de vos visiteurs ne voient pas votre site correctement
+
+Bonjour [PRENOM/M./Mme],
+
+J'ai visité [URL_SITE] depuis mon smartphone (comme 70% des
+internautes aujourd'hui) et l'expérience est problématique :
+
+→ Texte illisible sans zoomer
+→ Boutons trop petits
+→ Navigation compliquée
+→ Formulaire de contact non-fonctionnel sur mobile
+
+Ces visiteurs repartent immédiatement... vers vos concurrents.
+
+En 2025, un site non-responsive = perte de 70% des opportunités.
+
+Je peux vous montrer en 15 minutes comment transformer votre site
+en outil de génération de leads efficace, sur tous les écrans.
+
+Disponible cette semaine ?
+
+Cordialement,
+[VOTRE_NOM]
+[VOTRE_ENTREPRISE]
+[VOTRE_TELEPHONE]
+
+---
+
+VERSION 4 : ANGLE "COMPARAISON AVANT/APRÈS"
+
+Objet : [ENTREPRISE] - Avant/Après : impact d'une refonte
+
+Bonjour [PRENOM/M./Mme],
+
+Votre site [URL_SITE] mérite une mise à jour.
+
+Voici ce qu'un de mes clients (secteur [SECTEUR] comme vous)
+a obtenu après refonte de son site obsolète :
+
+AVANT :
+- 2-3 demandes/mois via le site
+- Taux de rebond 75%
+- Temps moyen sur site : 30 secondes
+- Position Google : page 3-4
+
+APRÈS (3 mois) :
+- 25-30 demandes qualifiées/mois
+- Taux de rebond 35%
+- Temps moyen sur site : 3 min 20
+- Position Google : page 1
+
+Différence : design moderne + UX optimisée + référencement.
+
+Vous voulez ces résultats pour [ENTREPRISE] ?
+
+15 minutes d'échange pour voir comment ?
+
+Bien cordialement,
+[VOTRE_NOM]
+[VOTRE_ENTREPRISE]
+[VOTRE_TELEPHONE]
+
+---
+
+VERSION 5 : ANGLE "CONCURRENCE DIRECT"
+
+Objet : [ENTREPRISE] vs [CONCURRENT] - analyse digitale
+
+Bonjour [PRENOM/M./Mme],
+
+J'ai comparé votre site [URL_SITE] avec celui de [CONCURRENT],
+votre concurrent direct.
+
+Observations :
+- Leur site : moderne, responsive, formulaires optimisés
+- Leur site : 3-4 appels à l'action clairs
+- Leur site : témoignages clients, portfolio, blog actif
+
+Votre site : design 2010, pas responsive mobile, pas de CTA.
+
+Résultat : ils captent les leads que vous devriez obtenir.
+
+Je ne dis pas ça pour critiquer, mais parce que je sais que vous
+avez une expertise qui mérite d'être mieux présentée en ligne.
+
+15 minutes pour voir comment rattraper ce retard ?
+
+Cordialement,
+[VOTRE_NOM]
+[VOTRE_ENTREPRISE]
+[VOTRE_TELEPHONE]
+
+---
+
+CONSEILS D'UTILISATION :
+
+1. TOUJOURS visiter le site avant d'envoyer :
+   - Noter 3-4 problèmes spécifiques et concrets
+   - Tester sur mobile ET desktop
+   - Identifier le problème #1 (souvent : mobile)
+
+2. Être factuel, pas méchant :
+   - "Design daté" plutôt que "site moche"
+   - "Pourrait être optimisé" plutôt que "catastrophique"
+   - Ton constructif, pas critique
+
+3. Personnaliser avec détails :
+   - Mentionner un élément spécifique du site
+   - Comparer avec un concurrent réel si possible
+   - Donner un chiffre concret (temps de chargement, etc.)
+
+4. Focus sur le ROI :
+   - Ne pas parler "refonte" mais "génération de leads"
+   - Montrer l'impact business, pas juste l'esthétique
+   - Chiffrer le manque à gagner actuel
+
+5. Timing d'envoi :
+   - Mardi-Jeudi : meilleurs jours
+   - 9h-10h ou 14h-16h
+   - Éviter lundis et vendredis
+
+6. Follow-up :
+   - Relance 1 : J+4 avec autre angle (ex: mobile si première version était générale)
+   - Relance 2 : J+10 avec cas client similaire
+   - Relance 3 : J+21 puis archiver
